@@ -10,6 +10,12 @@ body {
     color: #333;
 }
 
+.image {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
 h1 {
     color: #0077cc;
     margin-bottom: 20px;
